@@ -28,7 +28,7 @@ Description: Provides the header files of Google 'Highway'
     a package.
 License: BSD_3_clause + file LICENSE
 Copyright: See inst/COPYRIGHTS for the bundled 'Highway' library.
-URL: https://github.com/louisaslett/highway
+URL: https://highway.louisaslett.com/, https://github.com/louisaslett/highway
 BugReports: https://github.com/louisaslett/highway/issues
 Depends: R (>= 4.4.0)
 Suggests: tinytest, knitr, rmarkdown
