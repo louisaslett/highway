@@ -1,4 +1,4 @@
-# 📦 {highway}: Google Highway SIMD for R packages <img src="man/figures/logo.png" align="right" height="278" alt="" />
+# 📦 {highway}: Google Highway SIMD for R packages <img src="inst/highway.png" align="right" height="278" alt="" />
 
 <!-- badges: start -->
 <!-- After CRAN acceptance, link this badge to https://CRAN.R-project.org/package=highway -->

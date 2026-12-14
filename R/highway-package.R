@@ -1,7 +1,5 @@
 #' highway: 'Highway' C++ headers for portable SIMD with runtime dispatch
 #'
-#' \if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
-#' 
 #' The package bundles the headers of Google's 'Highway' library so that
 #' other packages can write portable SIMD (single instruction, multiple data)
 #' kernels in C++ and use them through `LinkingTo: highway`. Kernels are
