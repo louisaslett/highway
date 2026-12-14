@@ -7,6 +7,8 @@
 ^dev$
 ^tools/update_highway\.sh$
 ^tools/\.cache$
+^inst/highway_hex\.png$
+^inst/highway_lrg_hex\.png$
 ^README\.Rmd$
 ^cran-comments\.md$
 ^_pkgdown\.yml$
